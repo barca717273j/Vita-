@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-vita-bg: #0B1220;
+  --color-vita-card: #111C2F;
+  --color-vita-border: #1F2D45;
+  --color-vita-accent: #3B82F6;
+}
+
+body {
+  @apply bg-[#0B1220] text-slate-200 antialiased overflow-hidden;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  background: radial-gradient(circle at top, #0F1C2E 0%, #0B1220 100%);
+}
+
+.mobile-container {
+  @apply w-full max-w-[420px] mx-auto h-screen flex flex-col relative bg-[#0B1220] shadow-2xl overflow-hidden;
+  background: linear-gradient(to bottom, #0B1220, #0F1C2E, #0A1626);
+}
+
+.premium-card {
+  @apply bg-[#111C2F] border border-[#1F2D45] rounded-[20px] shadow-lg transition-all duration-300;
+}
+
+::-webkit-scrollbar {
+  width: 0px;
+}

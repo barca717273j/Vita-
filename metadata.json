@@ -1,0 +1,7 @@
+{
+  "name": "VitaIA",
+  "description": "Seu companheiro de produtividade mobile-first com sistema de assinatura, loja de skins e gamificação real.",
+  "requestFramePermissions": [
+    "notifications"
+  ]
+}
